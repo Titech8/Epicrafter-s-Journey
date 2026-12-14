@@ -1,6 +1,6 @@
 package ej.blocs;
 
-public enum Type {	
+public enum Type {
 	MUR,
 	PORTE,
 	TOIT

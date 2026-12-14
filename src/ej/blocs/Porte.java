@@ -9,7 +9,7 @@ import ej.exceptions.IllegalBlocException;
 import ej.exceptions.PorteVerrouilleException;
 
 public class Porte extends Bloc {
-	
+
 	private static Logger logger = LogManager.getLogger(Porte.class);
 
 	private boolean verrouillee;
@@ -32,14 +32,14 @@ public class Porte extends Bloc {
 			verrouillee = true;
 		}
 	}
-	
+
 	public void forcerSerrure(Predicate<String> fonction) {
 		String cleSecrete = "#secret123";
 		if(this.verrouillee) {
 			if(fonction.test(cleSecrete)) {
 				this.verrouillee = false;
-			} 
+			}
 		}
 	}
-	
+
 }

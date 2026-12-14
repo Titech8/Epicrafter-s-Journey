@@ -12,17 +12,19 @@ import org.apache.logging.log4j.Logger;
 import ej.blocs.IBloc;
 import ej.exceptions.IllegalBlocException;
 
+
+
 public class KitDemarrage {
-	
+
 	private Logger logger = LogManager.getLogger(KitDemarrage.class);
 
 	private Set<IBloc> blocs = new LinkedHashSet<IBloc>();
 	private Set<String> motsCles = new LinkedHashSet<String>();
-	
+
 	public Set<IBloc> getBlocs() {
 		return blocs;
 	}
-	
+
 	public Set<String> getMotsCles() {
 		return motsCles;
 	}
@@ -40,12 +42,12 @@ public class KitDemarrage {
 		System.out.print("Liste des mots clés du kit : ");
 		motsCles.forEach(System.out::println);
 	}
-	
+
 	public void sauvegarder() {
 		StringBuilder builder = new StringBuilder();
 		builder.append("Kit de démarrage\n");
 		motsCles.forEach((motCle) -> builder.append(motCle + " "));
-		
+
 		try {
 			BufferedWriter writer = new BufferedWriter(new FileWriter("kit.txt"));
 			writer.write(builder.toString());
@@ -53,7 +55,7 @@ public class KitDemarrage {
 		} catch (IOException e) {
 			logger.error("Impossible d'écrire dans le fichier");
 		}
-		
-	}	
+
+	}
 
 }

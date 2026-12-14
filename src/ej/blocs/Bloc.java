@@ -6,7 +6,7 @@ import org.apache.logging.log4j.Logger;
 import ej.exceptions.IllegalBlocException;
 
 public abstract class Bloc implements IBloc {
-	
+
 	private static Logger logger = LogManager.getLogger(Bloc.class);
 
 	protected int longueur;
@@ -23,7 +23,7 @@ public abstract class Bloc implements IBloc {
 		this.largeur = largeur;
 		this.hauteur = hauteur;
 		this.couleur = couleur;
-		
+
 		/* Bloc de code pour simuler un problème de performance. */
 		try {
 			Thread.sleep(1000);
@@ -31,7 +31,7 @@ public abstract class Bloc implements IBloc {
 			logger.error("Problème lors de la construction du bloc");
 		}
 		/* Fin du bloc de code pour simuler un problème de performance. */
-		
+
 		logger.debug("Un bloc de type " + this.getClass().getSimpleName() + " a été construit.");
 	}
 
